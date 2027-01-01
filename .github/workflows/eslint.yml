@@ -39,7 +39,7 @@ jobs:
               run: npm ci
 
             - name: Run ESLint
-              run: npx eslint "src/**/*.ts" "tests/**/*.ts" --format @microsoft/eslint-formatter-sarif --output-file eslint-results.sarif
+              run: npx eslint "src/**/*.ts" "tests/**/*.ts" --format ./node_modules/eslint-sarif-next/dist/index.js --output-file eslint-results.sarif
               continue-on-error: true
 
             - name: Upload analysis results to GitHub

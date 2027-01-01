@@ -40,7 +40,7 @@
 	"homepage": "https://filen.io",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@microsoft/eslint-formatter-sarif": "^3.1.0",
+		"eslint-sarif-next": "^0.1.0",
 		"@types/fs-extra": "^11.0.4",
 		"@types/micromatch": "^4.0.9",
 		"@types/mime-types": "^2.1.4",
